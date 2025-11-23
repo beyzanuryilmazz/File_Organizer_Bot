@@ -36,8 +36,7 @@
     ".pdf": "Documents",
     ".mp4": "Videos",
     # Add your own rules here:
-    ".py": "Python_Scripts"
-}
+    ".py": "Python_Scripts"}
 
 ## License
 
