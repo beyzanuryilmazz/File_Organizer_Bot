@@ -1,7 +1,6 @@
 import shutil
 from src.constants import FILE_EXTENSIONS
 
-
 class FileOrganizer:
     #We put the file path into self with the __init__ function so that it can be stored
     # from the moment the object is created.

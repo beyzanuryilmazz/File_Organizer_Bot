@@ -1,0 +1,2 @@
+# This project uses only the Python Standard Libraries (pathlib, shutil).
+# There are no external dependencies (requiring pip installation).
