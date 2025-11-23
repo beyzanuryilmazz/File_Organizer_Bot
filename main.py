@@ -1,16 +1,24 @@
-# This is a sample Python script.
+from pathlib import Path
+# We import the Robot class
+from src.organizer import FileOrganizer
 
-# Press Shift+F10 to execute it or replace it with your code.
-# Press Double Shift to search everywhere for classes, files, tool windows, actions, and settings.
+# We fixed the variable name as TEST_DIR
+TEST_DIR = Path("test_folder")
 
+def main():
+    print("--- File Editor ---")
 
-def print_hi(name):
-    # Use a breakpoint in the code line below to debug your script.
-    print(f'Hi, {name}')  # Press Ctrl+F8 to toggle the breakpoint.
+    # 1. Security Check
+    if not TEST_DIR.exists():
+        print(f"ERROR: '{TEST_DIR}' no folder!")
+        return
 
+    print(f"Destination folder found: {TEST_DIR.absolute()}")
 
-# Press the green button in the gutter to run the script.
-if __name__ == '__main__':
-    print_hi('PyCharm')
+    # 2. Calling the Robot
+    # TEST_DIR here is the "test_folder" path we defined above.
+    app = FileOrganizer(TEST_DIR)
+    app.organize()
 
-# See PyCharm help at https://www.jetbrains.com/help/pycharm/
+if __name__ == "__main__":
+    main()
