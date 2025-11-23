@@ -1,0 +1,14 @@
+# Python sanal ortamı (Bunu asla göndermeyiz)
+.venv/
+venv/
+env/
+
+# PyCharm ayar dosyaları (Herkesin ayarı farklıdır, göndermeyiz)
+.idea/
+
+# Derlenmiş Python dosyaları (Gereksizdir)
+__pycache__/
+*.pyc
+
+# İşletim sistemi dosyaları
+.DS_Store
