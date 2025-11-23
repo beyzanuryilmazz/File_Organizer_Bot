@@ -21,7 +21,7 @@
 
 1. **Clone the repository:**
    ```bash
-   git clone [https://github.com/beyzanuryilmazz/File_Organizer_Bot.git](https://github.com/beyzanuryilmazz/File_Organizer_Bot.git)
+   git clone https://github.com/beyzanuryilmazz/File_Organizer_Bot.git
 
 2. **Run the bot:**
     ```bash
